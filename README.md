@@ -1,16 +1,20 @@
-# React + Vite
+# User Directory App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive web application built with **React** and **Vite** that fetches and displays user data from a REST API. This project demonstrates foundational React concepts, including state management, side effects, and component-based architecture.
 
-Currently, two official plugins are available:
+## Technologies Used
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* **React** (Functional Components, Hooks)
+* **Vite** (Build Tool)
+* **JavaScript (ES6+)**
+* **CSS3**
+* **REST API** Integration
 
-## React Compiler
+## What I Learned
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+During the development of this application, I focused on modern Front-End practices, specifically learning how to:
+* Initialize and configure a fast development environment using **Vite**.
+* Utilize React Hooks (`useState`, `useEffect`) to manage component state and handle side effects.
+* Asynchronously fetch external data from a REST API using the native `fetch` API.
+* Render dynamic lists of data in the UI efficiently.
+* Structure a React project for scalability and maintainability.
